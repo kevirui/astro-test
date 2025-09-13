@@ -9,9 +9,11 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/preact": "^4.1.1",
     "@astrojs/ts-plugin": "^1.10.4",
     "@tailwindcss/vite": "^4.1.13",
     "astro": "^5.13.6",
+    "preact": "^10.27.2",
     "tailwindcss": "^4.1.13"
   }
 }
